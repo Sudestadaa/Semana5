@@ -1,0 +1,6 @@
+inventariotest\testEliminarProducto.class
+inventariotest\testBuscarProductoPorNombre.class
+productotest\testActualizarPrecioCantidad.class
+productotest\testCreacionProducto.class
+inventariotest\testListarProductos.class
+inventariotest\testAgregarProducto.class
